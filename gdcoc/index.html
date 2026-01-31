@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Echo App - Janu</title>
+    <style>
+      body {
+        font-family: Arial;
+        text-align: center;
+        margin-top: 100px;
+      }
+
+      input {
+        padding: 10px;
+        width: 250px;
+      }
+
+      button {
+        padding: 10px 15px;
+        margin-left: 5px;
+      }
+
+      #output {
+        margin-top: 20px;
+        font-size: 18px;
+        color: green;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Simple Echo Web App</h2>
+
+    <input type="text" id="userInput" placeholder="Type something..." />
+
+    <button onclick="echoText()">Submit</button>
+
+    <div id="output"></div>
+
+    <script>
+      function echoText() {
+        const text = document.getElementById("userInput").value;
+        document.getElementById("output").innerText = "You entered: " + text;
+      }
+    </script>
+  </body>
+</html>
